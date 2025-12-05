@@ -1,0 +1,15 @@
+{
+  "name": "my-great-game",
+  "display_name": "My Great Game",
+  "description": "This game is really great",
+  "visibility": "public",
+  "authors": {
+    "display_name": "Frank Chiarulli Jr."
+  },
+  "dependencies": [
+    {
+      "name": "@rcade/input-classic",
+      "version": "1.0.0"
+    }
+  ]
+}
